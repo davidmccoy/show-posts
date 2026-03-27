@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Show Posts",
+  "description": "Auto-clicks the 'Show N posts' button on Twitter/X home timeline",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://twitter.com/home",
+        "https://x.com/home",
+        "https://twitter.com/home?*",
+        "https://x.com/home?*"
+      ],
+      "js": ["show-posts.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
